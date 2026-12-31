@@ -32,6 +32,7 @@ insta-json-viewer/
 
 ## Expected Media Folder Layout
 
+```text
 If you don't edit resolveMediaPath(), keep the viewer near your export files like this:
 
 **Doodles / stickers (from messages/photos/):** expected at ../photos/<file> relative to the viewer (or adjust if your export puts it elsewhere).
@@ -47,3 +48,4 @@ Simply, it should be like this:
         ├── videos/     # Chat videos
         ├── audio/      # Voice notes
         └── gifs/       # GIFs
+```
