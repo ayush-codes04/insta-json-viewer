@@ -27,6 +27,7 @@ insta-json-viewer/
     ├── .gitignore
     ├── LICENSE
     └── README.md
+```
 
 
 ## Expected Media Folder Layout
