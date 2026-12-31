@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Instagram Custom Chat Viewer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2 id="chat-header">
+      <!-- Hidden until JS detects/loads an avatar -->
+      <img id="group-avatar" class="group-icon" style="display:none;" alt="Icon">
+      <span id="chat-title">Instagram Chat Viewer</span>
+    </h2>
+
+    <div class="picker-box">
+      <label><b>Select Any Chat JSON File:</b><br>
+      <span style="font-size:11px; color:#a8a8a8;">Pick message_1.json or any export JSON file</span><br><br></label>
+      <input type="file" id="json-file" accept=".json"><br>
+      <!-- Shown by viewer.js once a chat is loaded (saves to device) -->
+      <button id="save-btn" class="btn" style="display:none; margin-top:12px; background:#12a150; width:100%;" onclick="saveFormattedChat()">💾 Save HTML Chat</button>
+    </div>
+    
+    <!-- Rendered messages appear here -->
+    <div id="status" class="status"><h3>Choose a JSON file above to render your chat.</h3></div>
+    <div id="chat-container"></div>
+  </div>
+  <script src="js/viewer.js"></script>
+</body>
+</html>
+
